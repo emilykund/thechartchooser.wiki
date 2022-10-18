@@ -1,9 +1,8 @@
 ## **Objective**
-
-## **Chart name**
+Relationships, Comparisons
 
 ## **Description**
-
+Arc charts are also referred to as parliament charts because they tend to visualize the seats in Parliament (in a semi-circle).  An arc/parliament chart can best be described as a unit chart and gauge chart had a baby.  This chart uses categorical data along with a measure. 
 
 ## **How to create this chart**
 
@@ -19,4 +18,4 @@ Reverse engineer this chart via the:
 
 Find this information helpful? Share it out using #thechartchooser.
 
-Have a request?  Log a pull request in Github.
+Have a request?  Let me know!
