@@ -1,8 +1,18 @@
-## Objective
-
 ## Chart name
+Gauge chart
 
-## Description
+## Objective
+Target
+
+##Graph literacy level
+Low  
+
+##Proficiency required
+Advanced
+
+##Description
+A gauge chart is used to visualize one number in relation to a target or range.  This chart is also referred to as a dial chart. 
+
 
 ## How to create this chart
 
@@ -18,4 +28,4 @@ Reverse engineer this chart via the
 
 Find this information helpful? Share it out using #thechartchooser.
 
-Have a request?  Log a pull request in Github.
+Have a request?  Let me know so I can review and prioritize.
