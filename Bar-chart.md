@@ -17,4 +17,4 @@ Reverse engineer this chart via the
 
 Find this information helpful? Share it out using #thechartchooser.
 
-Have a request?  Log a pull request in Github.
+Have a request? Let me know!
