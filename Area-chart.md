@@ -1,8 +1,11 @@
 ## Objective
+Time
 
 ## Chart name
+Area chart
 
 ## Description
+An area chart visualizes data over time but is more colorful in that color shades the areas between the lines and axis. 
 
 ## How to create this chart
 
@@ -14,7 +17,7 @@ Reverse engineer this chart via the
 * [ggplot2](https://www.trafforddatalab.io/graphics_companion/), 
 * [Vega](https://t.co/riqAz3mr0t), 
 * [Excel (available for purchase)](https://t.co/jODml17VD8)
-* [Flourish](https://app.flourish.studio/visualisation/11503545/edit?)
+
 
 Find this information helpful? Share it out using #thechartchooser.
 
